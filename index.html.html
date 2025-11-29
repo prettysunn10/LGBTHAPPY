@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Love Is Love – Cộng Đồng LGBT Việt Nam</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        :root {
+            --rainbow: linear-gradient(90deg, #ff2222, #ff9900, #fff200, #36d957, #2255ff, #a033ff);
+            --red: #ff2222;
+            --orange: #ff9900;
+            --yellow: #fff200;
+            --green: #36d957;
+            --blue: #2255ff;
+            --purple: #a033ff;
+        }
+
+        html,
+        body {
+            background: var(--rainbow);
+            min-height: 100vh;
+            font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+            color: #22213A;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: linear-gradient(120deg, #fff 26%, #f3f6fe 70%, #d5f6ff 100%);
+            min-height: 100vh;
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: var(--rainbow);
+            color: #fff;
+            text-align: center;
+            padding: 42px 10vw 30px;
+            min-height: 40px;
+            box-shadow: 0 2px 15px rgba(160, 51, 255, .08);
+            position: relative;
+            z-index: 1;
+        }
+
+        .lgbt-icon {
+            font-size: 2.6rem;
+            display: inline-block;
+            vertical-align: middle;
+            margin-right: 8px;
+            filter: drop-shadow(0 1px 8px rgba(255, 34, 34, .17));
+        }
+
+        .banner {
+            background: var(--rainbow);
+            border-radius: 24px;
+            margin: 0 auto 32px auto;
+            max-width: 900px;
+            padding: 44px 5vw 54px 5vw;
+            text-align: center;
+            box-shadow: 0 2px 20px rgba(160, 51, 255, .10);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .banner .lgbt-heart {
+            font-size: 3.3rem;
+            display: block;
+            margin: 0 auto 18px;
+            animation: bounceHeart 2.2s infinite;
+        }
+
+        @keyframes bounceHeart {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            15% {
+                transform: translateY(-19px);
+            }
+
+            28% {
+                transform: translateY(7px);
+            }
+        }
+
+        .banner h1 {
+            font-size: 2.3rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            margin: 0 0 17px 0;
+            text-shadow: 1px 2px 11px #fff3;
+            background: var(--rainbow);
+            -webkit-background-clip: text;
+            color: transparent;
+            background-clip: text;
+        }
+
+        .btn-cta {
+            display: inline-block;
+            background: var(--rainbow);
+            color: #fff;
+            border: none;
+            font-size: 1.15rem;
+            font-weight: 700;
+            padding: 17px 36px;
+            border-radius: 32px;
+            margin: 30px 0 0 0;
+            cursor: pointer;
+            box-shadow: 0 3px 13px rgba(255, 34, 34, .07);
+            transition: transform .16s, box-shadow .16s;
+            position: relative;
+            z-index: 3;
+            outline: none;
+        }
+
+        .btn-cta:hover,
+        .btn-cta:focus {
+            transform: scale(1.06);
+            box-shadow: 0 8px 22px rgba(34, 85, 255, .11);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 16px;
+            text-align: center;
+        }
+
+        section {
+            margin: 0 auto;
+            margin-bottom: 43px;
+            background: #fff;
+            border-radius: 22px;
+            box-shadow: 0 3px 18px rgba(34, 85, 255, .09);
+            padding: 38px 3vw 36px 3vw;
+            position: relative;
+            z-index: 2;
+        }
+
+        section h2 {
+            font-size: 1.45rem;
+            color: var(--purple);
+            font-weight: bold;
+            margin-bottom: 22px;
+        }
+
+        .intro-text {
+            font-size: 1.08rem;
+            color: var(--red);
+            margin-bottom: 3px;
+        }
+
+        /* Rainbow cards */
+        .rainbow-cards {
+            display: flex;
+            gap: 18px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 18px;
+            margin-top: 18px;
+        }
+
+        .color-card {
+            width: 134px;
+            min-height: 148px;
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 2px 14px rgba(34, 85, 255, .09);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            margin-bottom: 10px;
+            transition: transform .20s, box-shadow .20s;
+            border: 5px solid #eee;
+            position: relative;
+            outline: 0;
+        }
+
+        .color-card .circle {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            margin-bottom: 9px;
+            border: 2px solid #fff;
+        }
+
+        .color-red {
+            border-color: var(--red);
+        }
+
+        .color-orange {
+            border-color: var(--orange);
+        }
+
+        .color-yellow {
+            border-color: var(--yellow);
+        }
+
+        .color-green {
+            border-color: var(--green);
+        }
+
+        .color-blue {
+            border-color: var(--blue);
+        }
+
+        .color-purple {
+            border-color: var(--purple);
+        }
+
+        .color-red .circle {
+            background: var(--red);
+        }
+
+        .color-orange .circle {
+            background: var(--orange);
+        }
+
+        .color-yellow .circle {
+            background: var(--yellow);
+        }
+
+        .color-green .circle {
+            background: var(--green);
+        }
+
+        .color-blue .circle {
+            background: var(--blue);
+        }
+
+        .color-purple .circle {
+            background: var(--purple);
+        }
+
+        .color-card:hover,
+        .color-card:focus {
+            transform: scale(1.09) translateY(-5px);
+            box-shadow: 0 9px 30px rgba(34, 85, 255, .15);
+            z-index: 5;
+        }
+
+        .color-card h3 {
+            margin: 0;
+            font-size: 1.09rem;
+            font-weight: 700;
+            color: #22213A;
+            margin-bottom: 5px;
+            letter-spacing: 0.02em;
+        }
+
+        .color-card p {
+            margin: 0;
+            font-size: 0.99rem;
+            color: #666;
+            margin-bottom: 0;
+            line-height: 1.4;
+        }
+
+        /* Typing effect box */
+        .typing-box {
+            margin: 0 auto 16px auto;
+            padding: 18px 18px 20px 18px;
+            font-size: 1.22rem;
+            color: #fff;
+            background: var(--rainbow);
+            border-radius: 18px;
+            box-shadow: 0 1px 14px rgba(255, 34, 34, .12);
+            font-family: 'Fira Mono', 'Roboto Mono', monospace;
+            font-weight: 600;
+            min-height: 36px;
+            letter-spacing: 0.03em;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        /* Popup styles */
+        .popup-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(160, 51, 255, 0.13);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 50;
+        }
+
+        .popup {
+            background: #fff;
+            padding: 36px 28px 30px 28px;
+            border-radius: 26px;
+            box-shadow: 0 8px 42px rgba(255, 34, 34, .16);
+            max-width: 95vw;
+            min-width: 260px;
+            width: 350px;
+            text-align: center;
+            position: relative;
+            animation: pop-in .36s;
+        }
+
+        @keyframes pop-in {
+            0% {
+                transform: scale(.5);
+                opacity: .4;
+            }
+
+            80% {
+                transform: scale(1.08);
+                opacity: .98;
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .popup h3 {
+            color: var(--purple);
+            margin-bottom: 16px;
+            font-size: 1.16rem;
+            font-weight: 700;
+        }
+
+        .popup button.close {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: #fff0;
+            border: none;
+            font-size: 1.28rem;
+            color: var(--red);
+            cursor: pointer;
+            font-weight: bold;
+            transition: .14s;
+        }
+
+        .popup button.close:hover {
+            color: var(--purple);
+            transform: scale(1.2);
+        }
+
+        .popup form input,
+        .popup form textarea {
+            width: 95%;
+            margin: 7px 0 12px 0;
+            padding: 10px 13px;
+            border-radius: 8px;
+            border: 1.5px solid #ddd;
+            font-size: 1.05rem;
+            font-family: 'Segoe UI', Arial;
+            transition: border .16s;
+        }
+
+        .popup form input:focus,
+        .popup form textarea:focus {
+            outline: none;
+            border-color: var(--blue);
+        }
+
+        .popup form textarea {
+            min-height: 66px;
+            resize: vertical;
+        }
+
+        .popup form .popup-btn {
+            background: var(--rainbow);
+            color: #fff;
+            font-size: 1.14rem;
+            border-radius: 20px;
+            border: none;
+            padding: 11px 32px;
+            font-weight: 600;
+            box-shadow: 0 2px 12px rgba(160, 51, 255, 0.10);
+            cursor: pointer;
+            margin-top: 10px;
+            transition: transform .14s;
+        }
+
+        .popup form .popup-btn:hover,
+        .popup form .popup-btn:focus {
+            transform: scale(1.06);
+        }
+
+        .popup .thanks {
+            font-size: 1.13rem;
+            color: var(--green);
+            margin: 22px 0 0 0;
+            font-weight: 600;
+            letter-spacing: 0.01em;
+        }
+
+        /* Heart Animation */
+        .flying-heart {
+            position: absolute;
+            left: 50%;
+            font-size: 2rem;
+            opacity: 0.45;
+            pointer-events: none;
+            will-change: transform, opacity;
+            z-index: 99;
+            animation: heart-fly 2.6s ease-out forwards;
+        }
+
+        @keyframes heart-fly {
+            0% {
+                transform: translate(-50%, 0) scale(.92);
+                opacity: 0.70;
+            }
+
+            25% {
+                opacity: .92;
+            }
+
+            75% {
+                transform: translate(-50%, -130px) scale(1.2);
+                opacity: 0.70;
+            }
+
+            95% {
+                opacity: .05;
+            }
+
+            100% {
+                transform: translate(-50%, -180px) scale(.88);
+                opacity: 0;
+            }
+        }
+
+        /* Stories */
+        .stories {
+            margin-top: 10px;
+            margin-bottom: 30px;
+        }
+
+        .stories h2 {
+            color: var(--orange);
+            font-size: 1.22rem;
+            margin-bottom: 18px;
+            font-weight: 700;
+        }
+
+        .story-list {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .story-card {
+            background: linear-gradient(90deg, #fffbe7, #f2f6ff);
+            border-radius: 14px;
+            box-shadow: 0 2px 10px rgba(255, 153, 0, .07);
+            padding: 16px 19px 14px 19px;
+            min-width: 170px;
+            max-width: 300px;
+            text-align: left;
+            transition: box-shadow .19s;
+            font-size: 1.01rem;
+            position: relative;
+            flex: 1 0 170px;
+        }
+
+        .story-card:hover,
+        .story-card:focus {
+            box-shadow: 0 8px 28px rgba(255, 34, 34, .13);
+            transform: scale(1.04);
+        }
+
+        .story-card .icon {
+            font-size: 1.13rem;
+            margin-right: 7px;
+            color: var(--blue);
+        }
+
+        .story-card .story-author {
+            font-size: .93rem;
+            font-weight: 600;
+            color: var(--purple);
+            margin-top: 8px;
+            display: block;
+        }
+
+        /* Footer / Social */
+        footer {
+            background: var(--rainbow);
+            color: #fff;
+            text-align: center;
+            padding: 32px 4vw 25px 4vw;
+            margin-top: 44px;
+        }
+
+        .footer-social {
+            margin-bottom: 19px;
+        }
+
+        .footer-social a {
+            display: inline-block;
+            margin: 0 8px;
+            vertical-align: middle;
+            transition: transform .12s;
+        }
+
+        .footer-social a:hover {
+            transform: scale(1.18);
+        }
+
+        .footer-social img {
+            border-radius: 50%;
+            width: 28px;
+            height: 28px;
+            box-shadow: 0 1px 9px rgba(255, 99, 132, .14);
+            background: #fff;
+            vertical-align: middle;
+        }
+
+        .footer-note {
+            font-size: 1rem;
+            opacity: .97;
+            letter-spacing: 0.01em;
+            margin-top: 14px;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .rainbow-cards {
+                gap: 11px;
+            }
+        }
+
+        @media (max-width:750px) {
+
+            .rainbow-cards,
+            .story-list {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .container,
+            section,
+            .banner {
+                padding-left: 0;
+                padding-right: 0;
+            }
+
+            .story-card {
+                max-width: 96vw;
+            }
+        }
+
+        @media (max-width:570px) {
+            header {
+                padding: 28px 2vw 22px 2vw;
+            }
+
+            .banner {
+                padding: 22px 1vw 33px 1vw;
+            }
+
+            section {
+                padding: 21px 1vw 20px 1vw;
+            }
+
+            .footer-social img {
+                width: 23px;
+                height: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- HEADER & BANNER -->
+    <header>
+        <span class="lgbt-icon">🏳️‍🌈</span>
+        <span style="font-size:2.28rem;font-weight:700;letter-spacing:.01em;">
+            Love Is Love – Cộng Đồng LGBT Việt Nam
+        </span>
+    </header>
+    <div class="banner">
+        <span class="lgbt-heart">❤️</span>
+        <h1>Love Is Love – Tự Do & Bình Đẳng</h1>
+        <p style="color:#fff;font-size:1.09rem;font-weight:500;line-height:1.45;margin-bottom:5px;">
+            Chúng ta tôn vinh tự do, tôn trọng và sự đa dạng trong cộng đồng LGBT Việt Nam.<br />
+            Mỗi người đều xứng đáng được yêu thương, sống là chính mình!
+        </p>
+        <button class="btn-cta" onclick="ctaAction()">Tham Gia Cộng Đồng</button>
+        <!-- Heart fly animation trigger -->
+        <span style="font-size:0;display:none" id="heartTrigger">.</span>
+    </div>
+
+    <div class="container">
+        <!-- 1. GIỚI THIỆU -->
+        <section id="about">
+            <h2>Giới thiệu</h2>
+            <p class="intro-text">Cộng đồng LGBT luôn hướng tới sự tự do trong yêu thương, bình đẳng và tôn trọng tất cả
+                mọi giới tính. Sự đa dạng giúp xã hội giàu đẹp, tiến bộ và nhân văn hơn.</p>
+        </section>
+        <!-- 2. Ý NGHĨA CÁC MÀU CỜ LGBT -->
+        <section>
+            <h2>Ý nghĩa các màu cờ LGBT</h2>
+            <div class="rainbow-cards">
+                <div class="color-card color-red" tabindex="0">
+                    <div class="circle"></div>
+                    <h3>Đỏ – Life</h3>
+                    <p>Biểu tượng của sự sống, đam mê và sức mạnh yêu thương.</p>
+                </div>
+                <div class="color-card color-orange" tabindex="0">
+                    <div class="circle"></div>
+                    <h3>Cam – Healing</h3>
+                    <p>Đại diện cho sự chữa lành, hy vọng và năng lượng tích cực.</p>
+                </div>
+                <div class="color-card color-yellow" tabindex="0">
+                    <div class="circle"></div>
+                    <h3>Vàng – Sunlight</h3>
+                    <p>Màu của ánh sáng, niềm vui, sự lạc quan trong cuộc sống.</p>
+                </div>
+                <div class="color-card color-green" tabindex="0">
+                    <div class="circle"></div>
+                    <h3>Lục – Nature</h3>
+                    <p>Tượng trưng cho thiên nhiên, hài hòa và phát triển bền vững.</p>
+                </div>
+                <div class="color-card color-blue" tabindex="0">
+                    <div class="circle"></div>
+                    <h3>Lam – Serenity</h3>
+                    <p>Thể hiện sự bình yên, bình tĩnh và lắng nghe bản thân.</p>
+                </div>
+                <div class="color-card color-purple" tabindex="0">
+                    <div class="circle"></div>
+                    <h3>Tím – Spirit</h3>
+                    <p>Biểu trưng cho tinh thần đoàn kết, sáng tạo và sức mạnh cộng đồng.</p>
+                </div>
+            </div>
+        </section>
+        <!-- 3. THÔNG ĐIỆP ĐỘNG VIÊN EFFECT -->
+        <section>
+            <h2>Thông điệp động viên</h2>
+            <div class="typing-box" id="typing"></div>
+        </section>
+        <!-- 4. CÂU CHUYỆN TRUYỀN CẢM HỨNG -->
+        <section class="stories">
+            <h2>Câu chuyện truyền cảm hứng</h2>
+            <div class="story-list">
+                <div class="story-card">
+                    <span class="icon">🌟</span>
+                    <span>"Tôi từng sợ hãi, nhưng nhờ cộng đồng tôi biết mình không đơn độc."</span>
+                    <span class="story-author">– An</span>
+                </div>
+                <div class="story-card">
+                    <span class="icon">💡</span>
+                    <span>"LGBT không chỉ là một nhãn, mà là hành trình tìm về con người thực sự."</span>
+                    <span class="story-author">– Bình</span>
+                </div>
+                <div class="story-card">
+                    <span class="icon">🌈</span>
+                    <span>"Cầu vồng xuất hiện sau cơn mưa – ai cũng xứng đáng được hạnh phúc và được tự hào là chính
+                        mình."</span>
+                    <span class="story-author">– Hạnh</span>
+                </div>
+            </div>
+        </section>
+        <!-- 5. LIÊN HỆ FORM -->
+        <section>
+            <h2>Liên hệ</h2>
+            <button class="btn-cta" onclick="openPopup()">Gửi tin nhắn cho cộng đồng</button>
+        </section>
+    </div>
+
+    <!-- POPUP CONTACT FORM -->
+    <div class="popup-bg" id="popup-bg">
+        <div class="popup" id="popup">
+            <button class="close" onclick="closePopup()">&times;</button>
+            <h3>Liên hệ cùng cộng đồng 🌈</h3>
+            <form id="contactForm" autocomplete="off">
+                <input type="text" name="name" placeholder="Tên của bạn" required>
+                <input type="email" name="email" placeholder="Email liên hệ" required>
+                <textarea name="msg" placeholder="Lời nhắn gửi cộng đồng" required></textarea>
+                <button class="popup-btn" type="submit">Gửi đi</button>
+            </form>
+            <div class="thanks" id="thanks" style="display:none"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-social">
+            <a href="#" title="Facebook"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png"
+                    alt="Facebook"></a>
+            <a href="#" title="Instagram"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"
+                    alt="Instagram"></a>
+            <a href="#" title="YouTube"><img src="https://cdn-icons-png.flaticon.com/512/3670/3670147.png"
+                    alt="YouTube"></a>
+        </div>
+        <div class="footer-note">
+            © 2025 LGBT Việt Nam. Love Is Love – Be Proud! 🏳️‍🌈
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT EFFECTS -->
+    <script>
+        // --- Typing Effect ---
+        const text = '“Bạn xứng đáng được yêu thương theo cách của riêng mình.”';
+        let i = 0, j = 0;
+        function typeEffect() {
+            const target = document.getElementById('typing');
+            if (!target) return;
+            if (i <= text.length) {
+                target.innerHTML = text.substring(0, i) + (i % 2 == 0 ? '_' : '');
+                i++; setTimeout(typeEffect, 42 + (Math.random() * 28));
+            } else {
+                setTimeout(() => { typeEraseEffect() }, 1000);
+            }
+        }
+        function typeEraseEffect() {
+            const target = document.getElementById('typing');
+            if (!target) return;
+            if (i > 0) {
+                target.innerHTML = text.substring(0, i - 1) + (i % 2 == 0 ? '_' : '');
+                i--; setTimeout(typeEraseEffect, 19);
+            } else {
+                setTimeout(() => { typeEffect() }, 900);
+            }
+        }
+        window.onload = typeEffect;
+
+        // --- Popup Form ---
+        function openPopup() {
+            document.getElementById('popup-bg').style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+            document.getElementById('thanks').style.display = 'none';
+            document.getElementById('contactForm').style.display = 'block';
+            document.getElementById('contactForm').reset();
+        }
+        function closePopup() {
+            document.getElementById('popup-bg').style.display = 'none';
+            document.body.style.overflow = '';
+        }
+        document.getElementById('contactForm').onsubmit = function (e) {
+            e.preventDefault();
+            document.getElementById('contactForm').style.display = 'none';
+            document.getElementById('thanks').innerHTML = 'Cảm ơn bạn đã kết nối cùng cộng đồng 🌈';
+            document.getElementById('thanks').style.display = 'block';
+            setTimeout(closePopup, 1700);
+            spawnHeart();
+        };
+
+        // --- CTA SCROLL ---
+        function ctaAction() {
+            var pos = document.getElementById('about').getBoundingClientRect().top + window.pageYOffset - 18;
+            window.scrollTo({ top: pos, behavior: 'smooth' });
+            spawnHeart();
+        }
+
+        // --- Heart Animation ---
+        function spawnHeart() {
+            for (let k = 0; k < 2 + (Math.random() * 2); k++) {
+                let heart = document.createElement('span');
+                heart.className = 'flying-heart';
+                heart.textContent = '❤️';
+                heart.style.left = (`${40 + Math.random() * 34}%`);
+                heart.style.fontSize = (`${1.1 + (Math.random() * 1.3)}rem`);
+                heart.style.top = (`${window.innerHeight * 0.42 + Math.random() * 40}px`);
+                document.body.appendChild(heart);
+                setTimeout(() => { heart.remove(); }, 2650);
+            }
+        }
+        // --- Card Keyboard Focus ---
+        document.querySelectorAll('.color-card').forEach(el => {
+            el.onkeydown = function (e) { if (e.key == 'Enter' || e.key == ' ') { el.click(); } }
+            el.onclick = function () { spawnHeart(); }
+        });
+    </script>
+</body>
+
+</html>
